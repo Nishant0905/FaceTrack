@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Database / logs / images
+data/database/
+data/logs/
+data/unknown_faces/
+data/dataset/
+
+# Settings
+config/settings.json
+
+# IDE
+.vscode/
+.idea/
+
