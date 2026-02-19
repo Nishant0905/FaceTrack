@@ -24,8 +24,7 @@ def detect_faces(
     """
     Detect face bounding boxes in an RGB image.
 
-    Returns list of (top, right, bottom, left) tuples — same format as
-    face_recognition for drop-in compatibility.
+    Returns list of (top, right, bottom, left) tuples.
     """
     try:
         gray = cv2.cvtColor(image_rgb, cv2.COLOR_RGB2GRAY)

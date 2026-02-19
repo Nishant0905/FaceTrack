@@ -466,7 +466,7 @@ class AboutPage(QWidget):
             "<b>Technologies:</b>",
             "• PySide6 (Qt for Python)",
             "• OpenCV for webcam capture",
-            "• face_recognition (dlib) for face detection & embedding",
+            "• DeepFace (FaceNet) for face detection & embedding",
             "• SQLite for persistent storage",
             "",
             "<b>Features:</b>",
