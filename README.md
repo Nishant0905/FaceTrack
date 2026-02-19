@@ -1,6 +1,6 @@
 # FaceTrack Pro – Real-Time Face Recognition System
 
-A production-grade desktop application for real-time webcam-based face recognition with a modern PySide6 GUI, dataset management, SQLite persistence, and attendance logging.
+A production-grade desktop application for real-time webcam-based face recognition using **DeepFace (FaceNet)** with a modern PySide6 GUI, dataset management, SQLite persistence, and attendance logging.
 
 ![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
@@ -68,10 +68,7 @@ FaceTrackPro/
 ### Prerequisites
 
 - **Python 3.9+**
-- **CMake** and a **C++ compiler** (required by `dlib` / `face_recognition`)
-  - **macOS**: `xcode-select --install`
-  - **Ubuntu/Debian**: `sudo apt install build-essential cmake`
-  - **Windows**: Install [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+- No CMake or C++ compiler needed — all dependencies are pure Python / pre-built wheels
 
 ### Steps
 
@@ -90,6 +87,8 @@ pip install -r requirements.txt
 # 4. Run the application
 python main.py
 ```
+
+> **Note:** On first run, DeepFace will download the FaceNet model weights (~90MB). This is a one-time download.
 
 ---
 
